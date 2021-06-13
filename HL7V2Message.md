@@ -1,1 +1,0 @@
-HL7V2Message
